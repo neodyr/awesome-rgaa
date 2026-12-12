@@ -4,7 +4,7 @@ Une liste collaborative de ressources francophones dédiées au RGAA (Référent
 
 L'objectif de ce dépôt est de centraliser les référentiels officiels, dépôts open source, outils d'audit, extensions de navigateur et guides techniques utiles aux auditeurs, développeurs et designers francophones.
 
-## Sommaire
+## Contents
 
 - [Référentiels et textes officiels](#référentiels-et-textes-officiels)
 - [RGAA 5 (Travaux en cours)](#rgaa-5-travaux-en-cours)
