@@ -1,4 +1,4 @@
-# Awesome RGAA
+# Awesome RGAA [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 Une liste collaborative de ressources francophones dédiées au RGAA (Référentiel général d'amélioration de l'accessibilité), aux normes européennes et à l'accessibilité numérique.
 
