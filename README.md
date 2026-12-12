@@ -45,6 +45,9 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [HeadingsMap](https://addons.mozilla.org/fr/firefox/addon/headingsmap/) - Extension permettant d'inspecter la hiérarchie des titres (h1 à h6) et les zones ARIA d'une page.
 - [Playwright Accessibility Testing](https://playwright.dev/docs/accessibility-testing) - Intégration d'audits automatisés axe-core dans les tests de bout en bout.
 - [UC-Compagnon](https://chromewebstore.google.com/detail/uc-compagnon/mlaicbfelpfklafamaplfgkmhhnahoaa) - Extension d'Urbilog qui centralise les 106 critères RGAA (tests, instructions et références) directement dans le navigateur.
+- [La-Va11ydette](https://github.com/Orange-OpenSource/La-Va11ydette) - Application web open source d'Orange qui facilite les audits d'accessibilité grâce à une checklist RGAA adaptable à ses besoins.
+- [Diagnostic Flash (DesignGouv)](https://design.numerique.gouv.fr/outils/diagnostic-flash/) - Outil officiel d'estimation rapide et partielle de l'accessibilité d'un site, utilisable sans expertise technique.
+- [Grilles d'audit Copsaé](https://github.com/copsae/outils-audits-accessibilite) - Grilles d'audit RGAA (conformité complète, audit flash, graphisme) maintenues par un collectif d'organismes publics.
 
 ## Tests de contraste et lecteurs d'écran
 
