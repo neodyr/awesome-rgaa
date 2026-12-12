@@ -44,6 +44,7 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Extension de tests automatisés basée sur le moteur open source axe-core.
 - [HeadingsMap](https://addons.mozilla.org/fr/firefox/addon/headingsmap/) - Extension permettant d'inspecter la hiérarchie des titres (h1 à h6) et les zones ARIA d'une page.
 - [Playwright Accessibility Testing](https://playwright.dev/docs/accessibility-testing) - Intégration d'audits automatisés axe-core dans les tests de bout en bout.
+- [UC-Compagnon](https://chromewebstore.google.com/detail/uc-compagnon/mlaicbfelpfklafamaplfgkmhhnahoaa) - Extension d'Urbilog qui centralise les 106 critères RGAA (tests, instructions et références) directement dans le navigateur.
 
 ## Tests de contraste et lecteurs d'écran
 
