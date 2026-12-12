@@ -49,6 +49,9 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [La-Va11ydette](https://github.com/Orange-OpenSource/La-Va11ydette) - Application web open source d'Orange qui facilite les audits d'accessibilité grâce à une checklist RGAA adaptable à ses besoins.
 - [Diagnostic Flash (DesignGouv)](https://design.numerique.gouv.fr/outils/diagnostic-flash/) - Outil officiel d'estimation rapide et partielle de l'accessibilité d'un site, utilisable sans expertise technique.
 - [Grilles d'audit Copsaé](https://github.com/copsae/outils-audits-accessibilite) - Grilles d'audit RGAA (conformité complète, audit flash, graphisme) maintenues par un collectif d'organismes publics.
+- [Asqatasun](https://gitlab.com/asqatasun/Asqatasun) - Moteur d'audit open source français conçu pour évaluer la conformité RGAA de pages ou de parcours complets.
+- [Accessibility Insights for Web](https://accessibilityinsights.io/) - Extension open source de Microsoft incluant un inspecteur visuel de l'ordre de tabulation, très utile pour le critère 12.7 du RGAA.
+- [Pa11y](https://github.com/pa11y/pa11y) - Outil en ligne de commande open source pour lancer des tests d'accessibilité automatisés sur des pages web, intégrable en intégration continue.
 
 ## Tests de contraste et lecteurs d'écran
 
@@ -72,6 +75,7 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [Design Systems France](https://designsystems.fr/) - Collectif francophone réunissant designers produit et développeurs autour des systèmes de design accessibles.
 - [A11y France](https://a11yfrance.org/) - Association fédérant les professionnels de l'accessibilité numérique en France.
 - [Paris Web](https://www.paris-web.fr/) - Conférences et communauté francophone historique autour de la qualité web et de l'accessibilité.
+- [Recensement des outils d'accessibilité numérique (data.gouv.fr, 2026)](https://www.data.gouv.fr/datasets/outils-gratuits-pour-tester-laccessibilite-numerique-dun-site-ou-dun-document-2026) - Jeu de données public comparant les outils gratuits de test de l'accessibilité utilisés en France.
 
 ## Formations et ressources pédagogiques
 
