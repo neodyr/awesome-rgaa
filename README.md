@@ -70,6 +70,6 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 
 ## Contribuer
 
-Les contributions sont les bienvenues ! Consultez le fichier [CONTRIBUTING.md](CONTRIBUTING.md) pour connaître les règles d'ajout d'une ressource.
+Les contributions sont les bienvenues ! Consultez le fichier [CONTRIBUTING.md](CONTRIBUTING.md) pour connaître les règles d'ajout d'une ressource. Le fichier [ACCESSIBILITY.md](ACCESSIBILITY.md) documente les pratiques d'accessibilité respectées par ce dépôt.
 
 > **Note :** Les outils de surcouche automatique (widgets « overlays ») ne sont pas acceptés dans cette liste.
