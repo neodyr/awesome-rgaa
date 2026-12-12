@@ -10,6 +10,7 @@ Pour garantir la qualité et l'utilité de ce dépôt pour la communauté franco
 2. **Utilité technique ou méthodologique** : Privilégiez les outils open source, guides pratiques, documentations officielles et retours d'expérience concrets.
 3. **Pas de promotion commerciale** : Les pages purement commerciales, annuaires d'agences ou prestataires ne sont pas acceptés.
 4. **Exclusion des « overlays »** : Les widgets de surcouche promettant une mise en conformité automatique sans correction du code source sont systématiquement refusés.
+5. **Formations : accès libre uniquement** : Seules les formations gratuites, MOOC en libre accès et ressources pédagogiques ouvertes sont acceptées (les catalogues de formations payantes et organismes commerciaux sont exclus).
 
 ## Comment proposer un ajout ?
 

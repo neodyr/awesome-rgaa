@@ -13,6 +13,7 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [Tests de contraste et lecteurs d'écran](#tests-de-contraste-et-lecteurs-décran)
 - [Design Systems et guides techniques](#design-systems-et-guides-techniques)
 - [Communautés et veille](#communautés-et-veille)
+- [Formations et ressources pédagogiques](#formations-et-ressources-pédagogiques)
 - [Contribuer](#contribuer)
 
 ## Référentiels et textes officiels
@@ -71,6 +72,13 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [Design Systems France](https://designsystems.fr/) - Collectif francophone réunissant designers produit et développeurs autour des systèmes de design accessibles.
 - [A11y France](https://a11yfrance.org/) - Association fédérant les professionnels de l'accessibilité numérique en France.
 - [Paris Web](https://www.paris-web.fr/) - Conférences et communauté francophone historique autour de la qualité web et de l'accessibilité.
+
+## Formations et ressources pédagogiques
+
+- [Formations DesignGouv](https://design.numerique.gouv.fr/formations/) - Formations en ligne gratuites de la DINUM à destination des agents publics, développeurs et designers.
+- [Concevez un contenu web accessible (OpenClassrooms)](https://openclassrooms.com/fr/courses/6691346-concevez-un-contenu-web-accessible) - Cours en accès libre pour s'initier à l'accessibilité web et découvrir les technologies d'assistance.
+- [MOOC Accessibilité numérique (Inria, FUN-MOOC)](https://www.fun-mooc.fr/fr/cours/accessibilite-numerique/) - Le support pédagogique de référence pour comprendre les situations de handicap et les technologies d'assistance.
+- [Conférences Paris Web en replay](https://www.paris-web.fr/revoir) - Des centaines de conférences gratuites en français sur la qualité web et la mise en œuvre concrète du RGAA, depuis 2006.
 
 ## Contribuer
 
