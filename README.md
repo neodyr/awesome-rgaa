@@ -41,7 +41,7 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 
 ## Outils d'audit et extensions
 
-- [Assistant RGAA (Extension navigateur)](https://addons.mozilla.org/fr/firefox/addon/assistant-rgaa/) - Extension officielle pour faciliter la vérification des critères RGAA directement dans le navigateur.
+- [Assistant RGAA](https://github.com/boscop-fr/assistant-rgaa) - Extension créée par la DINUM et maintenue par Boscop pour faciliter la vérification des critères et tests RGAA directement dans le navigateur.
 - [axe DevTools](https://www.deque.com/axe/devtools/) - Extension de tests automatisés basée sur le moteur open source axe-core.
 - [HeadingsMap](https://addons.mozilla.org/fr/firefox/addon/headingsmap/) - Extension permettant d'inspecter la hiérarchie des titres (h1 à h6) et les zones ARIA d'une page.
 - [Playwright Accessibility Testing](https://playwright.dev/docs/accessibility-testing) - Intégration d'audits automatisés axe-core dans les tests de bout en bout.
