@@ -1,0 +1,75 @@
+# Awesome RGAA
+
+Une liste collaborative de ressources francophones dédiées au RGAA (Référentiel général d'amélioration de l'accessibilité), aux normes européennes et à l'accessibilité numérique.
+
+L'objectif de ce dépôt est de centraliser les référentiels officiels, dépôts open source, outils d'audit, extensions de navigateur et guides techniques utiles aux auditeurs, développeurs et designers francophones.
+
+## Sommaire
+
+- [Référentiels et textes officiels](#référentiels-et-textes-officiels)
+- [RGAA 5 (Travaux en cours)](#rgaa-5-travaux-en-cours)
+- [Dépôts GitHub officiels (DINUM / DISIC)](#dépôts-github-officiels-dinum--disic)
+- [Outils d'audit et extensions](#outils-daudit-et-extensions)
+- [Tests de contraste et lecteurs d'écran](#tests-de-contraste-et-lecteurs-décran)
+- [Design Systems et guides techniques](#design-systems-et-guides-techniques)
+- [Communautés et veille](#communautés-et-veille)
+- [Contribuer](#contribuer)
+
+## Référentiels et textes officiels
+
+- [RGAA 4.1.2 (Site officiel)](https://accessibilite.numerique.gouv.fr/) - Le référentiel actuellement opposable en France (13 thématiques, 106 critères, 258 tests).
+- [RAAM 1.1](https://accessibilite.public.fr/raam1.1/) - Référentiel d'évaluation de l'accessibilité des applications mobiles (iOS et Android).
+- [Norme européenne EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/) - Exigences d'accessibilité pour les produits et services TIC en Europe (base de l'European Accessibility Act).
+- [WCAG 2.2 (W3C)](https://www.w3.org/TR/WCAG22/) - Les règles internationales pour l'accessibilité des contenus web.
+- [Générateur de déclaration d'accessibilité](https://betagouv.github.io/a11y-generateur-declaration/) - Outil officiel de la DINUM pour générer une déclaration conforme.
+
+## RGAA 5 (Travaux en cours)
+
+> **Note :** Le RGAA 5 est en cours de finalisation (entrée en vigueur prévue par décret en 2027). Seul le RGAA 4.1.2 reste applicable pour les audits légaux actuels.
+
+- [Prévisualisation interactive des 129 critères du RGAA 5](https://neodyr.com/rgaa5/) - Explorateur complet du corpus RGAA 5 (web, mobile, bureautique) avec filtres par support et recherche plein texte.
+- [Analyse technique du dépôt RGAA 5](https://neodyr.com/blog/analyse-depot-rgaa5.html) - Décryptage des 17 thématiques, des 569 tests et des évolutions structurelles issues du dépôt DISIC.
+- [Sources et données JSON du RGAA 5 (DISIC)](https://github.com/DISIC/rgaa-rgaa5) - Dossier officiel contenant les fichiers Markdown et criteres.json du futur référentiel.
+
+## Dépôts GitHub officiels (DINUM / DISIC)
+
+- [DISIC/Ara](https://github.com/DISIC/Ara) - Plateforme web open source permettant de réaliser des audits RGAA et de générer les rapports et déclarations.
+- [DISIC/teleservice-conformite](https://github.com/DISIC/teleservice-conformite) - Futur téléservice de dépôt des déclarations d'accessibilité et hébergement des sources du RGAA 5.
+- [DISIC/rgaa-rgaa4](https://github.com/DISIC/rgaa-rgaa4) - Sources officielles de la version 4 du RGAA.
+- [GouvernementFR/dsfr](https://github.com/GouvernementFR/dsfr) - Système de Design de l'État français, conçu nativement pour la conformité RGAA.
+
+## Outils d'audit et extensions
+
+- [Assistant RGAA (Extension navigateur)](https://addons.mozilla.org/fr/firefox/addon/assistant-rgaa/) - Extension officielle pour faciliter la vérification des critères RGAA directement dans le navigateur.
+- [axe DevTools](https://www.deque.com/axe/devtools/) - Extension de tests automatisés basée sur le moteur open source axe-core.
+- [HeadingsMap](https://addons.mozilla.org/fr/firefox/addon/headingsmap/) - Extension permettant d'inspecter la hiérarchie des titres (h1 à h6) et les zones ARIA d'une page.
+- [Tanaguru Webext](https://github.com/Tanaguru/webextension) - Extension open source d'analyse d'accessibilité orientée RGAA.
+- [Playwright Accessibility Testing](https://playwright.dev/docs/accessibility-testing) - Intégration d'audits automatisés axe-core dans les tests de bout en bout.
+
+## Tests de contraste et lecteurs d'écran
+
+- [Colour Contrast Analyser (CCA)](https://www.tpgi.com/color-contrast-checker/) - Logiciel de référence pour mesurer les ratios de contraste texte et composants graphiques.
+- [NVDA (NonVisual Desktop Access)](https://www.nvaccess.org/) - Lecteur d'écran gratuit et open source de référence sous Windows.
+- [VoiceOver](https://www.apple.com/accessibility/) - Lecteur d'écran natif intégré à macOS et iOS.
+- [TalkBack](https://support.google.com/accessibility/android/answer/6283677) - Lecteur d'écran natif intégré à Android.
+- [Orca](https://gnome.pages.gitlab.gnome.org/orca/) - Lecteur d'écran open source pour les environnements Linux / GNOME.
+
+## Design Systems et guides techniques
+
+- [Orange A11y Guidelines](https://a11y-guidelines.orange.com/fr/) - Recommandations pratiques de développement, design et rédaction accessible en français.
+- [Guides méthodologiques DesignGouv](https://design.numerique.gouv.fr/formation/design-guide-pratique/) - Fiches pratiques pour les développeurs, designers et chefs de projet du secteur public.
+- [Notice d'accessibilité AcceDe Web](https://www.accede-web.com/) - Guides détaillés de conception et d'intégration HTML/CSS/ARIA.
+- [Référentiel Opquast](https://checklists.opquast.com/fr/) - Règles d'assurance qualité web incluant de nombreux prérequis liés à l'accessibilité.
+
+## Communautés et veille
+
+- [Liste de discussion officielle RGAA (Renater)](https://listes-ena.francearchives.fr/sympa/info/rgaa) - Liste d'entraide animée par la communauté et l'équipe DesignGouv.
+- [Design Systems France](https://designsystems.fr/) - Collectif francophone réunissant designers produit et développeurs autour des systèmes de design accessibles.
+- [A11y France](https://a11y-france.com/) - Association fédérant les professionnels de l'accessibilité numérique en France.
+- [Paris Web](https://www.paris-web.fr/) - Conférences et communauté francophone historique autour de la qualité web et de l'accessibilité.
+
+## Contribuer
+
+Les contributions sont les bienvenues ! Consultez le fichier [CONTRIBUTING.md](CONTRIBUTING.md) pour connaître les règles d'ajout d'une ressource.
+
+> **Note :** Les outils de surcouche automatique (widgets « overlays ») ne sont pas acceptés dans cette liste.

@@ -1,0 +1,23 @@
+# Contribuer à Awesome RGAA
+
+Merci de votre intérêt pour l'enrichissement de cette liste collaborative !
+
+## Règles d'inclusion
+
+Pour garantir la qualité et l'utilité de ce dépôt pour la communauté francophone, merci de respecter ces critères avant de proposer un lien :
+
+1. **Pertinence** : La ressource doit être en français ou directement applicable au cadre réglementaire français et européen (RGAA, RAAM, EN 301 549, EAA).
+2. **Utilité technique ou méthodologique** : Privilégiez les outils open source, guides pratiques, documentations officielles et retours d'expérience concrets.
+3. **Pas de promotion commerciale** : Les pages purement commerciales, annuaires d'agences ou prestataires ne sont pas acceptés.
+4. **Exclusion des « overlays »** : Les widgets de surcouche promettant une mise en conformité automatique sans correction du code source sont systématiquement refusés.
+
+## Comment proposer un ajout ?
+
+- **Via une Pull Request (recommandé)** : Modifiez le fichier `README.md` en ajoutant votre lien au format `- [Nom de la ressource](URL) - Description concise en une phrase.` dans la catégorie appropriée.
+- **Via une Issue** : Si vous n'utilisez pas Git, ouvrez simplement une Issue en indiquant le nom de la ressource, son lien et une courte description.
+
+## Conseils rapides
+
+- Vérifiez que le lien n'est pas déjà présent dans la liste.
+- Choisissez la catégorie la plus proche ; proposez une nouvelle catégorie via une Issue si nécessaire.
+- Gardez les descriptions courtes, factuelles et neutres.
