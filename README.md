@@ -20,7 +20,7 @@ L'objectif de ce dépôt est de centraliser les référentiels officiels, dépô
 - [RGAA 4.1.2 (Site officiel)](https://accessibilite.numerique.gouv.fr/) - Le référentiel actuellement opposable en France (13 thématiques, 106 critères, 258 tests).
 - [RAAM 1.1](https://accessibilite.public.lu/fr/raam1.1/) - Référentiel d'évaluation de l'accessibilité des applications mobiles (iOS et Android).
 - [Norme européenne EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/) - Exigences d'accessibilité pour les produits et services TIC en Europe (base de l'European Accessibility Act).
-- [WCAG 2.2 (W3C)](https://www.w3.org/TR/WCAG22/) - Les règles internationales pour l'accessibilité des contenus web.
+- [WCAG 2.2 (traduction française officielle)](https://www.w3.org/Translations/WCAG22-fr/) - Les règles internationales pour l'accessibilité des contenus web, dans leur version française publiée par le W3C.
 - [Générateur de déclaration d'accessibilité](https://betagouv.github.io/a11y-generateur-declaration/) - Outil officiel de la DINUM pour générer une déclaration conforme.
 
 ## RGAA 5 (Travaux en cours)

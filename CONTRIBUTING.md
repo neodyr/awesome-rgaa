@@ -6,7 +6,7 @@ Merci de votre intérêt pour l'enrichissement de cette liste collaborative !
 
 Pour garantir la qualité et l'utilité de ce dépôt pour la communauté francophone, merci de respecter ces critères avant de proposer un lien :
 
-1. **Pertinence** : La ressource doit être en français ou directement applicable au cadre réglementaire français et européen (RGAA, RAAM, EN 301 549, EAA).
+1. **Pertinence** : La ressource doit être en français, ou directement applicable au cadre réglementaire français et européen (RGAA, RAAM, EN 301 549, EAA). Sont admises à titre exceptionnel les normes de référence disponibles uniquement en anglais (EN 301 549, WCAG) et les outils techniques incontournables du quotidien des auditeurs et développeurs francophones (ex. NVDA, Colour Contrast Analyser, axe-core, Playwright).
 2. **Utilité technique ou méthodologique** : Privilégiez les outils open source, guides pratiques, documentations officielles et retours d'expérience concrets.
 3. **Pas de promotion commerciale** : Les pages purement commerciales, annuaires d'agences ou prestataires ne sont pas acceptés.
 4. **Exclusion des « overlays »** : Les widgets de surcouche promettant une mise en conformité automatique sans correction du code source sont systématiquement refusés.
