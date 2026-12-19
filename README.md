@@ -5,7 +5,7 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 ## Contents
 
 - [Référentiels et textes officiels](#référentiels-et-textes-officiels)
-- [RGAA 5 en cours d’élaboration](#rgaa-5-en-cours-délaboration)
+- [RGAA 5 en version bêta](#rgaa-5-en-version-bêta)
 - [Dépôts officiels](#dépôts-officiels)
 - [Méthodologie et outils d’audit](#méthodologie-et-outils-daudit)
 - [Extensions de navigateur](#extensions-de-navigateur)
@@ -24,13 +24,21 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 
 - [RGAA 4.1.2](https://accessibilite.numerique.gouv.fr/methode/criteres-et-tests/) - Critères et tests classés par thématique, avec les correspondances WCAG et les cas particuliers.
 - [Obligations légales en France](https://accessibilite.numerique.gouv.fr/obligations/) - Présente les organismes concernés et les documents à publier.
+- [European Accessibility Act (EAA) — Directive (UE) 2019/882](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32019L0882) - Texte officiel en français des exigences européennes d’accessibilité applicables à certains produits et services.
+- [Application de l’EAA en France (DGCCRF)](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite) - Fiche pratique pour identifier les produits et services concernés, les obligations des professionnels et les exemptions.
 - [Norme européenne EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/) - Versions de la norme européenne sur les exigences d’accessibilité des produits et services numériques.
 - [WCAG 2.2 (traduction française officielle)](https://www.w3.org/Translations/WCAG22-fr/) - Les règles internationales pour l'accessibilité des contenus web, dans leur version française publiée par le W3C.
 
-## RGAA 5 en cours d’élaboration
+## RGAA 5 en version bêta
 
-> Les critères et les tests de cette version de travail peuvent encore évoluer.
+> La DINUM a publié la bêta le 17 décembre 2026. Le RGAA 5 n’est pas encore applicable. Le RGAA 4.1.2 reste en vigueur.
 
+- [Site officiel du RGAA 5 bêta](https://rgaa5.accessibilite.numerique.gouv.fr/) - Accès aux trois référentiels, au glossaire et aux environnements de test.
+- [Référentiel web](https://rgaa5.accessibilite.numerique.gouv.fr/rgaa/web/) - Critères et tests pour les sites et applications web.
+- [Référentiel mobile](https://rgaa5.accessibilite.numerique.gouv.fr/rgaa/mobile/) - Critères et tests pour les applications mobiles.
+- [Référentiel bureautique](https://rgaa5.accessibilite.numerique.gouv.fr/rgaa/bureautique/) - Critères et tests pour les documents bureautiques.
+- [Note de révision du RGAA 4.1.2 vers le RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/notes/) - Présente les changements entre les deux versions.
+- [Annonce de la DINUM du 17 décembre 2026](https://www.numerique.gouv.fr/sinformer/espace-presse/accessibilite-numerique-publication-beta-rgaa-5/) - Présente les principales évolutions et le calendrier prévisionnel du RGAA 5.
 - [Sources du RGAA 5 dans DISIC/teleservice-conformite](https://github.com/DISIC/teleservice-conformite/tree/main/rgaa) - Documentation sur l’organisation des sources et la génération des données.
 - [Critères et tests en Markdown](https://github.com/DISIC/teleservice-conformite/tree/main/rgaa/content/criteres) - Un dossier par critère, avec les tests et les notes techniques pour chaque support concerné.
 - [Critères du RGAA 5 en JSON](https://github.com/DISIC/teleservice-conformite/blob/main/rgaa/data/5/criteres.json) - Fichier généré à partir des sources pour exploiter les critères dans un outil.
