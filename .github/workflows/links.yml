@@ -1,0 +1,28 @@
+name: Vérification des liens
+
+on:
+  schedule:
+    - cron: '17 6 * * 1' # Lundi à 06 h 17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Vérifier les fichiers Markdown
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.25.0
+          args: --verbose --no-progress --timeout 25 --max-retries 2 --max-concurrency 8 './**/*.md'
+          format: json
+          output: lychee.json
+          fail: false
+      - name: Signaler les erreurs et les redirections
+        run: python3 .github/links.py lychee.json >> "$GITHUB_STEP_SUMMARY"

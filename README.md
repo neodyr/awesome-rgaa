@@ -27,7 +27,9 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 - [European Accessibility Act (EAA) — Directive (UE) 2019/882](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32019L0882) - Texte officiel en français des exigences européennes d’accessibilité applicables à certains produits et services.
 - [Application de l’EAA en France (DGCCRF)](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/professionnels-vos-produits-et-services-doivent-etre-conformes-la-directive-accessibilite) - Fiche pratique pour identifier les produits et services concernés, les obligations des professionnels et les exemptions.
 - [Norme européenne EN 301 549](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/) - Versions de la norme européenne sur les exigences d’accessibilité des produits et services numériques.
+- [EN 301 549 v4.1.1 (PDF, septembre 2026)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/04.01.01_60/en_301549v040101p.pdf) - Texte de la norme en anglais, avec les exigences pour le web, les documents non web et les logiciels aux chapitres 9 à 11.
 - [WCAG 2.2 (traduction française officielle)](https://www.w3.org/Translations/WCAG22-fr/) - Les règles internationales pour l'accessibilité des contenus web, dans leur version française publiée par le W3C.
+- [WCAG2ICT (W3C)](https://www.w3.org/TR/wcag2ict-22/) - Guide en anglais pour interpréter les critères des WCAG 2.2 dans les documents et logiciels non web.
 
 ## RGAA 5 en version bêta
 
@@ -37,11 +39,15 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 - [Référentiel web](https://rgaa5.accessibilite.numerique.gouv.fr/rgaa/web/) - Critères et tests pour les sites et applications web.
 - [Référentiel mobile](https://rgaa5.accessibilite.numerique.gouv.fr/rgaa/mobile/) - Critères et tests pour les applications mobiles.
 - [Référentiel bureautique](https://rgaa5.accessibilite.numerique.gouv.fr/rgaa/bureautique/) - Critères et tests pour les documents bureautiques.
+- [Environnements de test du RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/environnement/) - Combinaisons de systèmes, de logiciels et de technologies d’assistance à utiliser selon le support.
+- [Modèles de déclaration d’accessibilité du RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/modele/) - Exemples pour le web et les applications mobiles, avec une rubrique dédiée aux points bloquants.
+- [Glossaire du RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/glossaire/) - Définitions des termes employés dans les critères et les tests.
+- [Documents de référence du RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/reference/) - Normes et sources techniques utilisées pour élaborer la bêta.
 - [Note de révision du RGAA 4.1.2 vers le RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/notes/) - Présente les changements entre les deux versions.
-- [Annonce de la DINUM du 17 décembre 2026](https://www.numerique.gouv.fr/sinformer/espace-presse/accessibilite-numerique-publication-beta-rgaa-5/) - Présente les principales évolutions et le calendrier prévisionnel du RGAA 5.
-- [Sources du RGAA 5 dans DISIC/teleservice-conformite](https://github.com/DISIC/teleservice-conformite/tree/main/rgaa) - Documentation sur l’organisation des sources et la génération des données.
-- [Critères et tests en Markdown](https://github.com/DISIC/teleservice-conformite/tree/main/rgaa/content/criteres) - Un dossier par critère, avec les tests et les notes techniques pour chaque support concerné.
-- [Critères du RGAA 5 en JSON](https://github.com/DISIC/teleservice-conformite/blob/main/rgaa/data/5/criteres.json) - Fichier généré à partir des sources pour exploiter les critères dans un outil.
+- [Communiqué du 17 décembre 2026](https://www.modernisation.gouv.fr/presse/accessibilite-numerique-letat-publie-la-version-beta-du-rgaa-5) - Présente les évolutions du référentiel et le transfert des missions d’accessibilité numérique à la DITSP au 1er janvier 2027.
+- [Sources du RGAA 5 dans DISIC/RGAA5](https://github.com/DISIC/RGAA5/tree/main/rgaa) - Documentation sur l’organisation des sources et la génération des données.
+- [Critères et tests en Markdown](https://github.com/DISIC/RGAA5/tree/main/rgaa/content/criteres) - Un dossier par critère, avec les tests et les notes techniques pour chaque support concerné.
+- [Critères du RGAA 5 en JSON](https://github.com/DISIC/RGAA5/blob/main/rgaa/data/5/criteres.json) - Fichier généré à partir des sources pour exploiter les critères dans un outil.
 - [Explorateur du RGAA 5 (Neodyr)](https://neodyr.com/rgaa-5/) - Recherche plein texte et filtres par support pour parcourir les critères.
 - [Analyse technique du RGAA 5 (Neodyr)](https://neodyr.com/blog/rgaa-5-referentiel-en-ligne-github.html) - Présentation des évolutions de la structure du référentiel et de ses thématiques.
 
@@ -49,7 +55,7 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 
 - [betagouv/a11y-generateur-declaration](https://github.com/betagouv/a11y-generateur-declaration) - Code source du formulaire qui génère une déclaration d’accessibilité.
 - [DISIC/Ara](https://github.com/DISIC/Ara) - Plateforme web open source permettant de réaliser des audits RGAA et de générer les rapports et déclarations.
-- [DISIC/teleservice-conformite](https://github.com/DISIC/teleservice-conformite) - Code du téléservice de déclaration de conformité qui héberge aussi les travaux du RGAA 5.
+- [DISIC/RGAA5](https://github.com/DISIC/RGAA5) - Code du site de la bêta du RGAA 5 et du téléservice de dépôt des déclarations d’accessibilité.
 - [GouvernementFR/dsfr](https://github.com/GouvernementFR/dsfr) - Code source des composants du Système de design de l’État.
 
 ## Méthodologie et outils d’audit
@@ -95,6 +101,8 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 
 - [Créer un PDF accessible avec Word ou LibreOffice (DesignGouv)](https://design.numerique.gouv.fr/outils/checklist-pdf/) - Liste des vérifications à faire dans le document source et lors de l’export.
 - [RAPDF 1.1 du Luxembourg](https://accessibilite.public.lu/fr/rapdf1.1/referentiel-technique.html) - Critères et procédures de test pour auditer un document PDF.
+- [veraPDF](https://verapdf.org/) - Validateur open source qui contrôle les exigences vérifiables automatiquement des profils PDF/UA-1 et PDF/UA-2.
+- [PDF A11y Checker](https://github.com/neodyr/pdf-a11y-checker) - Outil libre de diagnostic préliminaire dans le navigateur, avec grilles de vérification manuelle et version hors ligne.
 
 ## Systèmes de design et composants accessibles
 
@@ -124,7 +132,7 @@ Une sélection de ressources pour comprendre le Référentiel général d’amé
 
 ## Formations et ressources pédagogiques
 
-- [Formations DesignGouv](https://design.numerique.gouv.fr/formations/) - Formations en ligne gratuites de la DINUM à destination des agents publics, développeurs et designers.
+- [Formations DesignGouv](https://design.numerique.gouv.fr/formations/) - Formations en ligne gratuites à destination des agents publics, développeurs et designers.
 - [Concevez un contenu web accessible (OpenClassrooms)](https://openclassrooms.edu/fr/courses/6691346-concevez-un-contenu-web-accessible) - Cours en accès libre pour s'initier à l'accessibilité web et découvrir les technologies d'assistance.
 - [MOOC Accessibilité numérique (Inria, FUN-MOOC)](https://www.fun-mooc.fr/fr/cours/accessibilite-numerique/) - Le support pédagogique de référence pour comprendre les situations de handicap et les technologies d'assistance.
 - [Conférences Paris Web en replay](https://www.paris-web.fr/revoir) - Des centaines de conférences gratuites en français sur la qualité web et la mise en œuvre concrète du RGAA, depuis 2006.

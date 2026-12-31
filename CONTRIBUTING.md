@@ -22,3 +22,7 @@ Pour garantir la qualité et l'utilité de ce dépôt pour la communauté franco
 - Vérifiez que le lien n'est pas déjà présent dans la liste.
 - Choisissez la catégorie la plus proche ; proposez une nouvelle catégorie via une Issue si nécessaire.
 - Gardez les descriptions courtes, factuelles et neutres.
+
+## Vérification des liens
+
+[Lychee](https://github.com/lycheeverse/lychee) vérifie les fichiers Markdown chaque lundi à 06 h 17 UTC. Dans GitHub Actions, ouvrez « Vérification des liens » pour consulter le résumé ou lancer le contrôle manuellement. Les redirections sont listées. Les réponses HTTP 403 et 429 déclenchent un avertissement à vérifier dans un navigateur. Les autres erreurs et les délais dépassés font échouer le contrôle.
